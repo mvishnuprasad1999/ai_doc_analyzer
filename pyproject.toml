@@ -1,0 +1,18 @@
+[project]
+name = "doc-analyzer-with-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.135.1",
+    "langchain>=1.2.12",
+    "langchain-community>=0.4.1",
+    "opencv-python>=4.13.0.92",
+    "pillow>=12.1.1",
+    "pytesseract>=0.3.13",
+    "python-multipart>=0.0.22",
+    "requests>=2.32.5",
+    "streamlit>=1.55.0",
+    "uvicorn>=0.41.0",
+]
